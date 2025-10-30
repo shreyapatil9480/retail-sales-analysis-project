@@ -66,3 +66,5 @@ The notebook is designed to be executed cell by cell. It first loads the dataset
 ## License
 
 This project is released under the MIT License. Feel free to use, modify, and distribute it as part of your portfolio or learning materials.
+
+Additional note: This repository includes a synthetic dataset and analysis notebook for demonstration purposes.
